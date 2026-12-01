@@ -21,7 +21,7 @@
     --border-color: #e2e8f0;
     --border-card-hover: rgba(0, 43, 92, 0.35);
     --border-code: #cbd5e1;
-    --border-focus: #002b5c;
+    --border-focus: rgba(0, 43, 92, 0.35);
     --shadow-card: 0 4px 14px rgba(0, 30, 66, 0.04);
     --shadow-card-hover: 0 16px 32px rgba(0, 30, 66, 0.09);
 
@@ -68,7 +68,7 @@ body.dark-mode {
     --border-color: #1e2f4a;
     --border-card-hover: rgba(96, 165, 250, 0.4);
     --border-code: #233857;
-    --border-focus: #60a5fa;
+    --border-focus: rgba(96, 165, 250, 0.4);
     --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.22);
     --shadow-card-hover: 0 16px 34px rgba(0, 0, 0, 0.42);
 
@@ -214,7 +214,7 @@ body.dark-mode .brand-icon {
 
 .btn-theme:hover {
     background-color: var(--bg-main);
-    border-color: var(--brand-primary);
+    border-color: var(--border-card-hover);
 }
 
 .btn-theme.animated .icon {
