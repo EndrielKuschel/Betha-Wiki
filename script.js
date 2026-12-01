@@ -151,7 +151,7 @@ function buscarCards(termoForcado = null) {
 
         if (categoriaAtual === 'mensagens') {
             pageTitle.innerText = "Mensagens Padrões";
-            pageDesc.innerText = "Clique no botão para copiar o template com a formatação correta para o chamado.";
+            pageDesc.innerText = "Mensagens prontas e padronizadas para envio rápido ao cliente nos chamados.";
         } else if (categoriaAtual === 'templates') {
             pageTitle.innerText = "Templates Padrões";
             pageDesc.innerText = "Estruturas prontas para abertura de incidentes e envio para outras equipes.";
