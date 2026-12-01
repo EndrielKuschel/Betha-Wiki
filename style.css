@@ -1,5 +1,5 @@
 /* ==========================================================================
-   VARIÁVEIS DE CORES E TEMA (PALETA INSTITUCIONAL BETHA)
+   VARIÁVEIS DE CORES E TEMA
    ========================================================================== */
 :root {
     /* Cores de Fundo */
@@ -10,14 +10,14 @@
     --bg-code: #f1f5f9;
     --bg-success: #059669;
 
-    /* Cores da Marca (Baseadas no Ícone Oficial #001e42) */
+    /* Cores da Marca */
     --brand-navy: #001e42;
     --brand-primary: #002b5c;
     --brand-primary-hover: #001e42;
     --brand-accent: #0f4c81;
     --brand-gradient: linear-gradient(145deg, #0a3566 0%, #001e42 100%);
 
-    /* Bordas e Sombras ( tingidas com o marinho da marca ) */
+    /* Bordas e Sombras */
     --border-color: #e2e8f0;
     --border-card-hover: rgba(0, 43, 92, 0.35);
     --border-code: #cbd5e1;
@@ -31,7 +31,7 @@
     --text-inverse: #ffffff;
     --text-code: #0f172a;
 
-    /* Cores de Badges (Sóbrias e Corporativas) */
+    /* Cores de Badges */
     --badge-msg-text: #002b5c;
     --badge-msg-bg: rgba(0, 43, 92, 0.08);
 
@@ -51,7 +51,7 @@
     --transition-smooth: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* Tema Escuro (Dark Mode Marinho Profundo) */
+/* Tema Escuro */
 body.dark-mode {
     --bg-main: #070e1a;
     --bg-sidebar: #0b1526;
@@ -400,7 +400,7 @@ body.dark-mode .brand-icon {
 }
 
 /* ==========================================================================
-   CARDS FLUTUANTES (OCUPANDO TODA A LARGURA)
+   CARDS FLUTUANTES
    ========================================================================== */
 .cards-grid {
     width: 100%;
@@ -585,7 +585,7 @@ a.btn-copy.btn-link:active {
 }
 
 /* ==========================================================================
-   CHATBOT FLUTUANTE (MARINHO INSTITUCIONAL)
+   CHATBOT FLUTUANTE
    ========================================================================== */
 .chatbot-widget {
     position: fixed;
@@ -782,7 +782,7 @@ a.btn-copy.btn-link:active {
 }
 
 /* ==========================================================================
-   RESPONSIVIDADE (CELULAR E TABLET)
+   RESPONSIVIDADE
    ========================================================================== */
 .sidebar-overlay {
     position: fixed;
