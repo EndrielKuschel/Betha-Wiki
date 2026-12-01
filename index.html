@@ -4,15 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Betha Wiki</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f4c81'/><text x='48' y='72' font-family='system-ui, sans-serif' font-weight='900' font-size='65' fill='%23c5a059' text-anchor='middle'>B</text><text x='80' y='32' font-size='24' text-anchor='middle'>✨</text></svg>">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23001e42'/><path fill-rule='evenodd' clip-rule='evenodd' d='M50 13C76 13 87 24 87 50C87 76 76 87 50 87C24 87 13 76 13 50C13 24 24 13 50 13ZM50 19.5C29.5 19.5 21.5 29.5 21.5 50C21.5 70.5 29.5 80.5 50 80.5C70.5 80.5 78.5 70.5 78.5 50C78.5 29.5 70.5 19.5 50 19.5Z' fill='%23f8f6f0'/><path fill-rule='evenodd' clip-rule='evenodd' d='M40.5 31H56.5C63.8 31 67.5 34.5 66.4 40.8C65.7 45 63.1 47.6 59.3 48.8C63.4 49.9 65.5 53.2 64.5 58.6C63.3 65.5 58.2 69 50.2 69H33.8L40.5 31ZM47.2 45.8H53.8C56.8 45.8 58.7 44.3 59.2 41.5C59.7 38.8 58.1 37.5 55.1 37.5H48.7L47.2 45.8ZM44.3 62.3H51.3C54.7 62.3 56.9 60.7 57.5 57.5C58.1 54.3 56.3 52.7 52.8 52.7H46L44.3 62.3Z' fill='%23f8f6f0'/></svg>">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- Overlay escuro para o menu mobile -->
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
     <nav class="sidebar">
         <div class="sidebar-top">
             <div class="sidebar-header">
-                <h2 class="brand-logo">Betha Wiki</h2>
+                <a href="#" class="brand-wrapper" onclick="location.reload()">
+                    <div class="brand-icon">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="100" height="100" rx="22" fill="#001e42"/>
+                            <!-- Moldura Squircle Betha -->
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M50 13C76 13 87 24 87 50C87 76 76 87 50 87C24 87 13 76 13 50C13 24 24 13 50 13ZM50 19.5C29.5 19.5 21.5 29.5 21.5 50C21.5 70.5 29.5 80.5 50 80.5C70.5 80.5 78.5 70.5 78.5 50C78.5 29.5 70.5 19.5 50 19.5Z" fill="#f8f6f0"/>
+                            <!-- Letra B inclinada -->
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M40.5 31H56.5C63.8 31 67.5 34.5 66.4 40.8C65.7 45 63.1 47.6 59.3 48.8C63.4 49.9 65.5 53.2 64.5 58.6C63.3 65.5 58.2 69 50.2 69H33.8L40.5 31ZM47.2 45.8H53.8C56.8 45.8 58.7 44.3 59.2 41.5C59.7 38.8 58.1 37.5 55.1 37.5H48.7L47.2 45.8ZM44.3 62.3H51.3C54.7 62.3 56.9 60.7 57.5 57.5C58.1 54.3 56.3 52.7 52.8 52.7H46L44.3 62.3Z" fill="#f8f6f0"/>
+                        </svg>
+                    </div>
+                    <div class="brand-text">
+                        <span class="brand-logo">Betha Wiki</span>
+                    </div>
+                </a>
+
                 <button id="theme-toggle" class="btn-theme" title="Alternar tema">
                     <span class="icon">🌓</span>
                 </button>
@@ -25,18 +42,6 @@
                 <li><a href="#" class="nav-link" onclick="filtrarCategoria('scripts', this)">Scripts</a></li>
                 <li><a href="#" class="nav-link" onclick="filtrarCategoria('relatorios', this)">Relatórios</a></li>
             </ul>
-
-            <div class="beethoven-card">
-                <div class="beethoven-header">
-                    <div class="ai-icon">✨</div>
-                    <span class="beethoven-tag">Assistente de Suporte</span>
-                </div>
-                <h3>Beethoven</h3>
-                <p>Gere scripts Groovy e relatórios personalizados com o Beethoven.</p>
-                <a href="https://gemini.google.com/gem/bd1345b90616" target="_blank" rel="noopener noreferrer" class="btn-beethoven">
-                    Falar com Beethoven
-                </a>
-            </div>
         </div>
         
         <div class="sidebar-footer">
@@ -46,22 +51,29 @@
     </nav>
 
     <main class="content">
-
-        <button id="mobile-menu-btn" class="mobile-menu-btn">
-            ☰ Menu
-        </button>
+        <!-- Barra superior visível apenas no celular -->
+        <div class="mobile-topbar">
+            <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir Menu">
+                ☰ Menu
+            </button>
+            <span class="mobile-brand">Betha Wiki</span>
+        </div>
 
         <header class="main-header">
-            <h1 id="page-title">Mensagens Padrões</h1>
-            <p id="page-desc">Clique no botão para copiar o template com a formatação correta para o chamado.</p>
-            
-            <div class="user-config-container">
-                <label for="input-nome-analista">Assinatura Automática:</label>
-                <input type="text" id="input-nome-analista" placeholder="Digite seu nome">
+            <div class="header-titles">
+                <h1 id="page-title">Mensagens Padrões</h1>
+                <p id="page-desc">Clique no botão para copiar o template com a formatação correta para o chamado.</p>
             </div>
+            
+            <div class="header-toolbar">
+                <div class="search-container">
+                    <input type="text" id="search-input" class="search-bar" placeholder="Pesquisar cards..." onkeyup="buscarCards()">
+                </div>
 
-            <div class="search-container">
-                <input type="text" id="search-input" class="search-bar" placeholder="Pesquisar cards..." onkeyup="buscarCards()">
+                <div class="user-config-container">
+                    <label for="input-nome-analista">Assinatura:</label>
+                    <input type="text" id="input-nome-analista" placeholder="Digite seu nome">
+                </div>
             </div>
         </header>
         

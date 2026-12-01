@@ -399,21 +399,31 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // ==========================================================================
-// LÓGICA DO MENU MOBILE
+// LÓGICA DO MENU MOBILE COM OVERLAY
 // ==========================================================================
 const mobileBtn = document.getElementById('mobile-menu-btn');
 const sidebar = document.querySelector('.sidebar');
+const sidebarOverlay = document.getElementById('sidebar-overlay');
+
+function fecharMenuMobile() {
+    sidebar.classList.remove('open');
+    if (sidebarOverlay) sidebarOverlay.classList.remove('active');
+}
 
 if (mobileBtn && sidebar) {
     mobileBtn.addEventListener('click', () => {
         sidebar.classList.toggle('open');
+        if (sidebarOverlay) sidebarOverlay.classList.toggle('active');
     });
-    
-    // Fecha o menu automaticamente quando clica em uma aba no celular
+
+    if (sidebarOverlay) {
+        sidebarOverlay.addEventListener('click', fecharMenuMobile);
+    }
+
     document.querySelectorAll('.nav-link').forEach(link => {
         link.addEventListener('click', () => {
-            if (window.innerWidth <= 768) {
-                sidebar.classList.remove('open');
+            if (window.innerWidth <= 900) {
+                fecharMenuMobile();
             }
         });
     });
